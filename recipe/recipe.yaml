@@ -1,5 +1,5 @@
 context:
-  version: "0.1.0"
+  version: "0.3.0"
 
 package:
   name: dokimi
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/dokimi/dokimi-${{ version }}.tar.gz
-  sha256: 4c99e8c8ca78c9bce988d18953ce1ff87d5a0c4faf8b5ff888e794336dbe985e
+  sha256: 915f5acca11dbf06b9ef3f439b1a8634b1925ff5f5cb56ab46411533f7dc2b67
 
 build:
   number: 0
